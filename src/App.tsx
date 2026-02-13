@@ -78,17 +78,6 @@ const repoCards = [
   },
 ];
 
-const activityHighlights = [
-  {
-    title: "Contributed to",
-    desc: "UptimeAI/uptime_webapp, UptimeAI/uptime_server, UptimeAI/uptime_ml",
-  },
-  {
-    title: "Issue activity",
-    desc: "83% commits, 0% issues, 17% pull requests",
-  },
-];
-
 function buildHeatmap(contributions: Contribution[]) {
   if (!contributions.length) {
     return {
